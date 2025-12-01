@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); /* Importa as fontes Lato e Poppins do Google Fonts */
+* { /* Seletor universal: aplica estas regras a TODOS os elementos da página */
+    margin: 0; /* Remove todas as margens externas padrão */
+    padding: 0; /* Remove todos os preenchimentos internos padrão */
+    box-sizing: border-box; /* Faz com que padding e border sejam incluídos no cálculo total da largura e altura do elemento */
+    font-family: "Lato", sans-serif; /* Define a fonte padrão para todos os textos como "Lato" */
+}
+
+body { /* Estiliza o elemento <body> */
+    display: flex; /* Ativa o layout flexbox para o corpo da página */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    align-items: center; /* Centraliza o conteúdo verticalmente */
+    height: 100vh; /* Define a altura do corpo para 100% da altura da tela (viewport height) */
+    background: url('./img/pink-cloud-background-ozxo0wmthdemzoy1.png'); /* Define uma imagem de fundo */
+    background-size: cover; /* Faz a imagem de fundo cobrir toda a área, sem distorcer */
+    background-position: center; /* Centraliza a imagem de fundo */
+}
+
+.container { /* Estiliza o elemento com a classe "container" (o formulário) */
+    width: 420px; /* Define a largura fixa do container */
+    background-color: transparent; /* Define o fundo como transparente */
+    border: 2px solid 0; /* Define uma borda (aqui está com valor 0, então não é visível) */
+    border-radius: 10px; /* Arredonda os cantos do container */
+    color: #fff; /* Define a cor do texto dentro do container como branco */
+    padding: 30px 40px; /* Adiciona preenchimento interno (30px em cima/baixo, 40px nos lados) */
+    box-shadow: 0 0 10px black; /* Adiciona uma sombra preta ao redor do container */
+    backdrop-filter: blur(5px); /* Aplica um efeito de desfoque nos elementos que estão atrás do container */
+}
+
+.container h1 { /* Estiliza o título <h1> dentro do container */
+    font-size: 36px; /* Define o tamanho da fonte */
+    text-align: center; /* Centraliza o texto */
+}
+
+.input-box { /* Estiliza as divs que contêm os campos de input e ícones */
+    position: relative; /* Define a posição como relativa para que os ícones possam ser posicionados absolutamente dentro dela */
+    width: 100%; /* Ocupa 100% da largura do elemento pai (o container) */
+    height: 50px; /* Define uma altura fixa */
+    margin: 30px 0; /* Adiciona margem de 30px em cima e embaixo */
+}
+
+.input-box input { /* Estiliza os campos de <input> dentro da "input-box" */
+    width: 100%; /* Ocupa 100% da largura da "input-box" */
+    height: 100%; /* Ocupa 100% da altura da "input-box" */
+    background-color: transparent; /* Fundo transparente */
+    border-radius: 40px; /* Arredonda bastante os cantos, criando um formato de pílula */
+    border: 2px solid white; /* Adiciona uma borda branca de 2px */
+    outline: none; /* Remove a borda que aparece ao clicar no campo */
+    font-size: 16px; /* Define o tamanho da fonte do texto digitado */
+    color: #fff; /* Define a cor do texto digitado como branco */
+    padding: 20px 45px 20px 20px; /* Adiciona preenchimento interno para não sobrepor o ícone (topo, direita, baixo, esquerda) */
+}
+
+.input-box input::placeholder { /* Estiliza o texto de exemplo (placeholder) do input */
+    color: #fff; /* Define a cor do placeholder como branco */
+}
+
+.input-box i { /* Estiliza os ícones <i> dentro da "input-box" */
+    position: absolute; /* Posição absoluta em relação ao pai (.input-box) */
+    right: 20px; /* Posiciona o ícone a 20px da borda direita */
+    top: 50%; /* Posiciona o topo do ícone no meio da altura do pai */
+    transform: translateY(-50%); /* Move o ícone 50% de sua própria altura para cima, centralizando-o verticalmente de forma precisa */
+    font-size: 20px; /* Define o tamanho do ícone */
+}
+
+.remember-forgot { /* Estiliza a div com as opções de "lembrar" e "esqueci senha" */
+    display: flex; /* Ativa o layout flexbox */
+    justify-content: space-between; /* Coloca o máximo de espaço entre os dois itens filhos (o label e o link) */
+    margin: -15px 0 15px; /* Define as margens (negativa em cima para aproximar dos inputs, positiva embaixo para afastar do botão) */
+}
+
+.remember-forgot label input { /* Estiliza o input (checkbox) dentro do label */
+    accent-color: #fff; /* Muda a cor da caixa de seleção quando marcada para branco */
+    margin-right: 5px; /* Adiciona uma pequena margem à direita do checkbox */
+}
+
+.remember-forgot a { /* Estiliza o link "Esqueci senha" */
+    text-decoration: none; /* Remove o sublinhado padrão do link */
+    color:#fff; /* Define a cor do texto como branco */
+}
+
+.remember-forgot a:hover { /* Estiliza o link quando o mouse passa por cima */
+    text-decoration: underline; /* Adiciona um sublinhado ao passar o mouse */
+}
+
+.login { /* Estiliza o botão de login */
+    width: 100%; /* Ocupa 100% da largura do container */
+    height: 50px; /* Define uma altura fixa */
+    background-color: #fff; /* Fundo branco */
+    border: none; /* Remove a borda padrão */
+    border-radius: 40px; /* Arredonda os cantos */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar o mouse */
+    font-size: 16px; /* Tamanho da fonte */
+    color: #333; /* Cor do texto (cinza escuro) */
+    font-weight: 600; /* Deixa a fonte em negrito (semi-bold) */
+    box-shadow: 0 0 10px ; /* Adiciona uma sombra */
+    margin-top: 20px; /* Adiciona margem no topo para separar dos elementos acima */
+}
+
+.login:hover { /* Estiliza o botão de login quando o mouse passa por cima */
+    background-color: transparent; /* Fundo fica transparente */
+    border: 2px solid white; /* Adiciona uma borda branca */
+    color: #fff; /* Cor do texto muda para branco */
+    transition: 0.5s; /* Faz a transição de estilos durar 0.5 segundos */
+}
+
+.register-link { /* Estiliza a div com o link de cadastro */
+    font-size: 14px; /* Tamanho da fonte */
+    text-align: center; /* Centraliza o texto */
+    margin: 20px 0 15px ; /* Adiciona margens verticais */
+}
+
+.register-link a { /* Estiliza o link "Cadastre-se" */
+    text-decoration: none; /* Remove o sublinhado */
+    color: #fff; /* Cor do texto branca */
+    font-weight: 600; /* Deixa a fonte em negrito (semi-bold) */
+}
+
+.register-link a:hover { /* Estiliza o link "Cadastre-se" quando o mouse passa por cima */
+    text-decoration: underline; /* Adiciona um sublinhado */
+}

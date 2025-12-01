@@ -1,0 +1,45 @@
+<!DOCTYPE html> <!-- Define o tipo de documento como HTML5 -->
+<html lang="pt-br"> <!-- Define o idioma principal do documento como Português do Brasil -->
+<head> <!-- Contém metadados e links para recursos externos -->
+    <meta charset="UTF-8"> <!-- Define o conjunto de caracteres como UTF-8 para suportar acentos e símbolos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Garante que a página seja responsiva em diferentes dispositivos -->
+    <wa-icon name="user-key"></wa-icon> <!-- Elemento de ícone (pode ser de uma biblioteca específica ou um web component) -->
+    <!-- Link para a folha de estilos da biblioteca de ícones Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Link para a folha de estilos da biblioteca de ícones Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Link para a sua folha de estilos local (styles.css) -->
+    <link rel="stylesheet" href="styles.css">
+    <title>Login</title> <!-- Define o título que aparece na aba do navegador -->
+</head>
+<body> <!-- Corpo do documento, onde o conteúdo visível da página é colocado -->
+    <main class="container"> <!-- Elemento principal que agrupa o conteúdo do formulário, com a classe "container" para estilização -->
+        <form> <!-- Inicia o formulário de login -->
+            <h1>Login</h1> <!-- Título principal do formulário -->
+             <div class="input-box"> <!-- Div para agrupar o campo de usuário e seu ícone -->
+               <input placeholder="Usuário" type="email"> <!-- Campo de entrada para o email/usuário, com um texto de exemplo (placeholder) -->
+               <i class="fa-solid fa-user"></i> <!-- Ícone de usuário da biblioteca Font Awesome -->
+            </div>
+
+             <div class="input-box"> <!-- Div para agrupar o campo de senha e seu ícone -->
+               <input placeholder="Senha" type="password"> <!-- Campo de entrada para a senha, do tipo "password" para ocultar os caracteres -->
+               <i class="bx bxs-lock-alt"></i> <!-- Ícone de cadeado da biblioteca Boxicons -->
+            </div>
+
+            <div class="remember-forgot"> <!-- Div para agrupar as opções "Lembrar senha" e "Esqueci senha" -->
+                <label> <!-- Rótulo para a caixa de seleção -->
+                  <input type="checkbox"> <!-- Caixa de seleção para a opção "Lembrar senha" -->
+                  Lembrar senha
+                </label>
+                <a href="#">Esqueci senha</a> <!-- Link para a página de recuperação de senha -->
+            </div>
+
+            <button type="submit" class="login">Login</button> <!-- Botão para enviar o formulário -->
+
+            <div class="register-link"> <!-- Div para o link de cadastro -->
+                <p>Não tem uma conta? <a href="#">Cadastre-se</a> </p> <!-- Parágrafo com um link para a página de cadastro -->
+            </div>
+    </form>
+    </main>
+</body>
+</html>
